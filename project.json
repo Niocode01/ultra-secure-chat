@@ -1,0 +1,27 @@
+{
+  "overview": "Ultra-secure chat app powered by real Internet Computer vetKD — private rooms, one-on-one messaging, and genuine end-to-end encryption where keys are derived by the IC distributed system, never stored or transmitted.",
+  "features": [
+    "Real IC vetKD encryption — keys derived by Internet Computer's distributed threshold system",
+    "Private chat rooms with identity-bound access control",
+    "One-on-one direct messaging with per-DM encryption context",
+    "Session salts for forward secrecy — rotate keys at any time",
+    "Sender names displayed above every message",
+    "Delete rooms and individual messages",
+    "Push notifications for Android and iOS",
+    "AI chatbot integration (Ollama support)",
+    "PWA install tutorial for home screen",
+    "Internet Identity authentication"
+  ],
+  "category": "productivity",
+  "tags": [
+    "chat",
+    "encryption",
+    "vetkd",
+    "internet-computer",
+    "private-messaging",
+    "end-to-end-encryption",
+    "pwa",
+    "push-notifications"
+  ],
+  "last_updated": "2026-05-10T18:28:05.561Z"
+}
